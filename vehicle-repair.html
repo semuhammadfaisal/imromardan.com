@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vehicle Repair &amp; Mechanical Services | IMRO International</title>
+  <meta name="description" content="IMRO International provides vehicle repair, fleet maintenance, spare parts, tyres, batteries, denting, auto electrical and mechanical services for government departments across KPK.">
+  <link rel="canonical" href="https://www.imrointernational.com/vehicle-repair.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .printing-page-hero {
+      position: relative;
+      overflow: hidden;
+      padding: 8rem 0 5rem;
+      background:
+        radial-gradient(ellipse 68% 48% at 88% 12%, rgba(212, 160, 23, 0.11) 0%, transparent 58%),
+        radial-gradient(ellipse 44% 42% at 6% 82%, rgba(15, 23, 42, 0.06) 0%, transparent 58%),
+        linear-gradient(180deg, #ffffff 0%, #f8fafc 55%, #f1f5f9 100%);
+    }
+
+    .printing-page-hero::before,
+    .printing-directory::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+      background-size: 44px 44px;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    .printing-hero-orb,
+    .printing-directory-decor {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(72px);
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
+    .printing-hero-orb-1 {
+      width: 300px;
+      height: 300px;
+      top: -100px;
+      right: 6%;
+      background: rgba(212, 160, 23, 0.16);
+    }
+
+    .printing-hero-orb-2 {
+      width: 220px;
+      height: 220px;
+      left: -70px;
+      bottom: -70px;
+      background: rgba(15, 23, 42, 0.07);
+    }
+
+    .printing-page-eyebrow,
+    .printing-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid rgba(212, 160, 23, 0.35);
+      border-radius: 999px;
+      background: rgba(212, 160, 23, 0.12);
+      color: var(--color-navy);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .printing-page-hero h1,
+    .printing-title {
+      font-family: var(--font-heading);
+      color: var(--color-heading);
+      font-weight: 700;
+    }
+
+    .printing-page-hero h1 {
+      font-size: clamp(2.45rem, 5vw, 4rem);
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+
+    .printing-page-hero .lead,
+    .printing-subtitle {
+      color: var(--color-text);
+      line-height: 1.8;
+      font-size: 1.06rem;
+    }
+
+    .printing-hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .printing-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.15rem;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(212, 160, 23, 0.25);
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .printing-hero-badge i,
+    .text-gold {
+      color: var(--color-gold);
+    }
+
+    .printing-hero-panel,
+    .printing-content-card,
+    .team-member-card,
+    .client-badge-item,
+    .other-services-card,
+    .cta-final-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(226, 232, 240, 0.95);
+      box-shadow: var(--shadow-md);
+    }
+
+    .printing-hero-panel {
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      position: relative;
+    }
+
+    .printing-hero-panel-icon,
+    .printing-card-icon,
+    .client-badge-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      background: rgba(212, 160, 23, 0.14);
+      color: var(--color-gold);
+      margin-bottom: 1rem;
+    }
+
+    .printing-hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.8rem;
+      margin-top: 1.25rem;
+    }
+
+    .printing-hero-stat {
+      padding: 1rem;
+      border-radius: var(--radius);
+      background: var(--color-bg-soft);
+      text-align: center;
+    }
+
+    .printing-hero-stat-num {
+      display: block;
+      color: var(--color-navy);
+      font-weight: 800;
+      font-size: 1.28rem;
+    }
+
+    .printing-hero-stat-label {
+      display: block;
+      color: var(--color-text-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .printing-directory {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    }
+
+    .printing-directory-decor {
+      width: 280px;
+      height: 280px;
+      right: -90px;
+      top: 16rem;
+      background: rgba(212, 160, 23, 0.13);
+    }
+
+    .printing-content-card,
+    .team-member-card {
+      position: relative;
+      overflow: hidden;
+      height: 100%;
+      padding: 1.6rem;
+      border-radius: var(--radius-lg);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .printing-content-card::before,
+    .team-member-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--color-gold), rgba(212, 160, 23, 0.18));
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .printing-content-card:hover,
+    .team-member-card:hover,
+    .client-badge-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .printing-content-card:hover::before,
+    .team-member-card:hover::before {
+      opacity: 1;
+    }
+
+    .printing-content-card h3,
+    .printing-content-card h4,
+    .team-member-card h3 {
+      color: var(--color-navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .printing-content-card li {
+      margin-bottom: 0.55rem;
+      color: var(--color-text);
+      line-height: 1.55;
+    }
+
+    .printing-content-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .printing-image-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 16rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .printing-showcase-img {
+      width: 100%;
+      height: 100%;
+      min-height: 16rem;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .printing-image-card:hover .printing-showcase-img {
+      transform: scale(1.05);
+    }
+
+    .printing-image-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 1.4rem;
+      color: #ffffff;
+      background: linear-gradient(180deg, transparent 0%, rgba(15, 23, 42, 0.86) 100%);
+    }
+
+    .printing-image-overlay i {
+      color: var(--color-gold);
+      font-size: 1.35rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .printing-image-overlay p {
+      margin: 0;
+      font-weight: 800;
+    }
+
+    .team-avatar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4rem;
+      height: 4rem;
+      border-radius: 50%;
+      background: var(--gradient-accent);
+      color: var(--color-navy);
+      font-weight: 800;
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .role {
+      color: var(--color-navy);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .credentials {
+      color: var(--color-text-light);
+      margin-bottom: 0;
+    }
+
+    .team-leader-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-top: 1rem;
+      padding: 0.45rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(212, 160, 23, 0.13);
+      color: var(--color-navy);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .client-badge-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .client-badge-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      min-height: 5.2rem;
+      padding: 1rem;
+      border-radius: var(--radius);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .client-badge-icon {
+      flex: 0 0 auto;
+      margin-bottom: 0;
+    }
+
+    .client-badge-name {
+      color: var(--color-navy);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .section-divider {
+      width: 100%;
+      height: 1px;
+      margin: 2.5rem 0;
+      background: linear-gradient(90deg, transparent, rgba(212, 160, 23, 0.55), transparent);
+    }
+
+    .tyre-records-block {
+      position: relative;
+      z-index: 2;
+      margin-bottom: 4.5rem !important;
+      clear: both;
+    }
+
+    .tyre-records-block .printing-content-card {
+      margin-bottom: 0;
+    }
+
+    .clients-section-heading {
+      position: relative;
+      z-index: 3;
+      padding-top: 1.5rem;
+      margin-top: 0 !important;
+      border-top: 1px solid rgba(212, 160, 23, 0.22);
+    }
+
+    .imro-table {
+      width: 100%;
+      margin: 0;
+      overflow: hidden;
+      border-collapse: separate;
+      border-spacing: 0;
+    }
+
+    .imro-table th,
+    .imro-table td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--color-border);
+      vertical-align: top;
+    }
+
+    .imro-table th {
+      background: rgba(15, 23, 42, 0.04);
+      color: var(--color-navy);
+      font-weight: 800;
+    }
+
+    .imro-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .other-services-section,
+    .cta-final-section {
+      padding: 4.5rem 0;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    }
+
+    .other-services-card {
+      padding: 2.4rem;
+      border-radius: var(--radius-lg);
+      text-align: center;
+    }
+
+    .cta-final-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: 2.2rem;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.97), rgba(30, 41, 59, 0.96));
+      color: #ffffff;
+    }
+
+    .cta-final-card h2 {
+      color: #ffffff;
+    }
+
+    .cta-final-card p {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .btn-outline-gold {
+      color: #ffffff;
+      border: 2px solid var(--color-gold);
+      background: transparent;
+      font-weight: 700;
+    }
+
+    .btn-outline-gold:hover,
+    .btn-outline-gold:focus {
+      color: var(--color-navy);
+      background: var(--color-gold);
+      border-color: var(--color-gold);
+    }
+
+    @media (max-width: 991.98px) {
+      .client-badge-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .cta-final-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .printing-page-hero {
+        padding: 7rem 0 3.5rem;
+      }
+
+      .printing-hero-stats,
+      .client-badge-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .printing-content-card,
+      .team-member-card,
+      .other-services-card,
+      .cta-final-card {
+        padding: 1.25rem;
+      }
+
+      .tyre-records-block {
+        margin-bottom: 3.25rem !important;
+      }
+
+      .clients-section-heading {
+        padding-top: 1.25rem;
+      }
+
+      .imro-table th,
+      .imro-table td {
+        min-width: 10rem;
+        padding: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav id="navbarImro" class="navbar navbar-expand-lg navbar-imro fixed-top" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">IMRO <span class="brand-accent">International</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavImro" aria-controls="navbarNavImro" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavImro">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+              <ul class="dropdown-menu dropdown-menu-imro" aria-labelledby="servicesDropdown">
+                <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                <li><a class="dropdown-item" href="printing.html">Printing Services</a></li>
+                <li><a class="dropdown-item active" aria-current="page" href="vehicle-repair.html">Vehicle Repair</a></li>
+                <li><a class="dropdown-item" href="Furniture%20Supply,%20Repair%20%26%20Maintenance.html">Furniture Supply, Repair &amp; Maintenance</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="clients.html">Clients</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+            <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-cta-nav" href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="printing-page-hero">
+      <div class="printing-hero-orb printing-hero-orb-1"></div>
+      <div class="printing-hero-orb printing-hero-orb-2"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7" data-aos="fade-right">
+            <span class="printing-page-eyebrow"><i class="fas fa-screwdriver-wrench me-2"></i>Government Fleet Support</span>
+            <h1>Vehicle Repair &amp; Mechanical Services</h1>
+            <p class="lead">IMRO International is a fully registered and pre-qualified government contractor providing comprehensive vehicle repair, maintenance, spare parts supply, and mechanical services to law enforcement agencies, government departments, and public sector organizations across Khyber Pakhtunkhwa, Pakistan.</p>
+            <p class="lead">With a dedicated team of skilled mechanical engineers, electricians, dent specialists, and technicians, we deliver reliable, cost-effective, and timely vehicle maintenance solutions that keep government fleets operational and road-ready.</p>
+            <div class="printing-hero-badges">
+              <div class="printing-hero-badge"><i class="fas fa-shield-halved"></i><span>NHMP Pre-Qualified</span></div>
+              <div class="printing-hero-badge"><i class="fas fa-building-columns"></i><span>16+ Govt. Departments</span></div>
+              <div class="printing-hero-badge"><i class="fas fa-clock"></i><span>Emergency Capability</span></div>
+            </div>
+          </div>
+          <div class="col-lg-5" data-aos="fade-left" data-aos-delay="100">
+            <div class="printing-hero-panel">
+              <div class="printing-hero-panel-icon"><i class="fas fa-award"></i></div>
+              <p><strong>Trusted Government Vehicle Contractor</strong></p>
+              <div class="printing-hero-stats">
+                <div class="printing-hero-stat">
+                  <span class="printing-hero-stat-num">11</span>
+                  <span class="printing-hero-stat-label">Team Members</span>
+                </div>
+                <div class="printing-hero-stat">
+                  <span class="printing-hero-stat-num">3 yrs</span>
+                  <span class="printing-hero-stat-label">NHMP Approved</span>
+                </div>
+                <div class="printing-hero-stat">
+                  <span class="printing-hero-stat-num">KPK</span>
+                  <span class="printing-hero-stat-label">Wide Coverage</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" style="background: var(--color-white);">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5" data-aos="fade-up">
+            <span class="printing-eyebrow">Mechanical Division</span>
+            <h2 class="printing-title">Our Mechanical &amp; Vehicle Repair Team</h2>
+            <p class="printing-subtitle mt-3">Led by Fakir Taj, Team Leader.</p>
+          </div>
+        </div>
+        <div class="row justify-content-center g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="team-member-card position-relative">
+              <div class="team-avatar">FT</div>
+              <h3>Fakir Taj</h3>
+              <p class="role">Team Leader</p>
+              <p class="credentials">Government fleet management and vehicle maintenance operations</p>
+              <div class="team-leader-badge"><i class="fas fa-star"></i><span>Team Leader</span></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="team-member-card"><div class="team-avatar">IS</div><h3>Israr</h3><p class="role">Denter</p><p class="credentials">Body Work Specialist</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member-card"><div class="team-avatar">AR</div><h3>Ali Rahman</h3><p class="role">Electrician</p><p class="credentials">Auto Electrical Systems</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="team-member-card"><div class="team-avatar">SU</div><h3>Shamad Ustaz</h3><p class="role">Senior Mechanic / Ustaz</p><p class="credentials">Senior workshop expertise</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="team-member-card"><div class="team-avatar">MU</div><h3>Mushtaq</h3><p class="role">Pushing / Panel Beating</p><p class="credentials">Panel and body correction</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member-card"><div class="team-avatar"><i class="fas fa-users"></i></div><h3>Mechanics Team</h3><p class="role">Riaz, Luqman, Usama, Sohail, Hussain, Rehan</p><p class="credentials">Mechanical repair and fleet maintenance support</p></div>
+          </div>
+        </div>
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="printing-content-card p-0 overflow-hidden">
+              <div class="table-responsive">
+                <table class="imro-table">
+                  <thead><tr><th>#</th><th>Name</th><th>Role/Specialization</th></tr></thead>
+                  <tbody>
+                    <tr><td>1</td><td><strong>Fakir Taj</strong></td><td>Team Leader</td></tr>
+                    <tr><td>2</td><td><strong>Israr</strong></td><td>Denter (Body Work Specialist)</td></tr>
+                    <tr><td>3</td><td><strong>Ali Rahman</strong></td><td>Electrician (Auto Electrical Systems)</td></tr>
+                    <tr><td>4</td><td><strong>Shamad Ustaz</strong></td><td>Senior Mechanic / Ustaz</td></tr>
+                    <tr><td>5</td><td><strong>Mushtaq</strong></td><td>Pushing / Panel Beating</td></tr>
+                    <tr><td>6</td><td><strong>Riaz</strong></td><td>Mechanic</td></tr>
+                    <tr><td>7</td><td><strong>Luqman</strong></td><td>Mechanic</td></tr>
+                    <tr><td>8</td><td><strong>Usama</strong></td><td>Mechanic</td></tr>
+                    <tr><td>9</td><td><strong>Sohail</strong></td><td>Mechanic</td></tr>
+                    <tr><td>10</td><td><strong>Hussain</strong></td><td>Mechanic</td></tr>
+                    <tr><td>11</td><td><strong>Rehan</strong></td><td>Mechanic</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="printing-directory section-padding">
+      <div class="printing-directory-decor"></div>
+      <div class="container position-relative">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10 text-center" data-aos="fade-up">
+            <span class="printing-eyebrow">Services</span>
+            <h2 class="printing-title">Our Vehicle &amp; Mechanical Services</h2>
+            <p class="printing-subtitle mt-3">Complete repair, maintenance, parts supply, body work, tyres, batteries, and special repair execution for government and institutional fleets.</p>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="printing-image-card">
+              <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=900&q=80" alt="Vehicle workshop repair service" class="printing-showcase-img">
+              <div class="printing-image-overlay">
+                <i class="fas fa-screwdriver-wrench"></i>
+                <p>Mechanical Repair</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="printing-image-card">
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&q=80" alt="Government fleet vehicle maintenance" class="printing-showcase-img">
+              <div class="printing-image-overlay">
+                <i class="fas fa-car-side"></i>
+                <p>Fleet Maintenance</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="printing-image-card">
+              <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=900&q=80" alt="Vehicle spare parts and tools" class="printing-showcase-img">
+              <div class="printing-image-overlay">
+                <i class="fas fa-gears"></i>
+                <p>Parts &amp; Diagnostics</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+              <h3>General Vehicle Repair &amp; Maintenance</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Complete engine overhaul and repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Gearbox repair and replacement</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Suspension and steering repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Brake system repair and replacement</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Clutch repair and adjustment</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Cooling system maintenance</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Exhaust system repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Preventive and periodic servicing</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-bolt"></i></div>
+              <h3>Auto Electrical Services</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Electrical system diagnosis and repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Battery installation and replacement</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Alternator and starter motor repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Wiring harness repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Air conditioning system repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Dashboard and instrument panel repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Lighting system repair and replacement</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-hammer"></i></div>
+              <h3>Denting &amp; Body Work</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Panel beating and dent removal</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Body restoration and reshaping</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Accident damage repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Body alignment and straightening</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Rust treatment and anti-corrosion work</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-car-battery"></i></div>
+              <h3>Tyre &amp; Battery Supply</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Bridgestone Tyres</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Dunlop Tyres</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Panther Tyres</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Volta Pakistan Batteries, 12V N-240 Series</li>
+                <li><i class="fas fa-check text-gold me-2"></i>All standard vehicle battery brands</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-gears"></i></div>
+              <h3>Spare Parts Supply</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Genuine and quality spare parts</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Engine parts, filters, belts and accessories</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Brake pads, discs, and drums</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Suspension and electrical components</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Parts supplied as per government specifications</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Old parts returned as per government rules</li>
+                <li><i class="fas fa-check text-gold me-2"></i>No subletting or holding of old spare parts</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-building-circle-check"></i></div>
+              <h3>Special/Petty Repair Works</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Government building and office repair works</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Police station repair and maintenance</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Infrastructure repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Cost estimate-based repair execution</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Completion certified by C&amp;W/CPO Engineers</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mb-5 tyre-records-block">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="section-divider"></div>
+            <h3 class="printing-title h4 mb-4 text-center">Confirmed Tyre Supply Records</h3>
+            <div class="printing-content-card p-0 overflow-hidden">
+              <div class="table-responsive">
+                <table class="imro-table">
+                  <thead><tr><th>Tyre Type</th><th>Brand</th><th>Application</th></tr></thead>
+                  <tbody>
+                    <tr><td>195R14</td><td>Bridgestone / Dunlop</td><td>Police Pickup Vehicles</td></tr>
+                    <tr><td>255/70 R15</td><td>Dunlop</td><td>TMA Fleet</td></tr>
+                    <tr><td>255/70 R16</td><td>Dunlop</td><td>TMA Fleet</td></tr>
+                    <tr><td>70/50 R16</td><td>Panther</td><td>TMA Fleet</td></tr>
+                    <tr><td>12 Volt N-240</td><td>Volta Pakistan</td><td>SNGPL/Govt. Vehicles</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mb-5 clients-section-heading">
+          <div class="col-lg-10 text-center" data-aos="fade-up">
+            <span class="printing-eyebrow">Clients</span>
+            <h2 class="printing-title">Our Government Clients</h2>
+            <p class="printing-subtitle mt-3">IMRO International proudly serves government departments and agencies across Khyber Pakhtunkhwa.</p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center g-4 mb-5">
+          <div class="col-lg-10" data-aos="fade-up">
+            <h3 class="printing-title h5 mb-3">Law Enforcement &amp; Police</h3>
+            <div class="client-badge-grid">
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-shield-halved"></i></div><span class="client-badge-name">DPO Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-shield-halved"></i></div><span class="client-badge-name">DPO Swabi</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-shield-halved"></i></div><span class="client-badge-name">DPO Mohmand</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-user-shield"></i></div><span class="client-badge-name">SP Investigation Nowshera</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-user-shield"></i></div><span class="client-badge-name">SP Investigation Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-road"></i></div><span class="client-badge-name">DIG Highways KPK</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-building-shield"></i></div><span class="client-badge-name">RPO Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-road-circle-check"></i></div><span class="client-badge-name">National Highways &amp; Motorway Police, Pre-Qualified Vendor FY 2021-22 to 2023-24</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center g-4 mb-5">
+          <div class="col-lg-10" data-aos="fade-up">
+            <h3 class="printing-title h5 mb-3">Health, Judicial, Education &amp; Public Departments</h3>
+            <div class="client-badge-grid">
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-truck-medical"></i></div><span class="client-badge-name">1122 Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-hospital"></i></div><span class="client-badge-name">DHQ Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-hospital-user"></i></div><span class="client-badge-name">MMC Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-scale-balanced"></i></div><span class="client-badge-name">District &amp; Civil Judge Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-gavel"></i></div><span class="client-badge-name">District Attorney Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-file-signature"></i></div><span class="client-badge-name">Public Prosecutor Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-school"></i></div><span class="client-badge-name">PDRM School Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-briefcase"></i></div><span class="client-badge-name">Labour Department Mardan</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="section-divider"></div>
+            <h2 class="printing-title text-center mb-4">Verified Government Contracts &amp; Work Orders</h2>
+            <div class="row g-4">
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">Supply of Tyres - DPO Mardan (FY 2020-21)</h3><p>17 Police Stations supplied with Pickup Tyres 195R14. Total Amount: Rs. <strong>2,235,400</strong>. Brands: Bridgestone / Dunlop.</p><p class="mb-0 small">Stations covered: PS City, PS Toru, PS Hoti, PS Par Hoti, PS Sher Garh, PS Takht Bhai, PS Saddar, PS Saro Shah, PS Kharki, PS Jabbar, PS Rustam, PS Shahbaz Garhi, PS Katlang, PS SMT, PS Garhi Kapura, PS Lund Khwar, PS Baizai.</p></div></div>
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">Supply of Batteries - SNGPL</h3><p>Battery: 12 Volt, Size N-240, 27 plates, Volta Pakistan. Quantity: 636 Nos. Total Value: Rs. <strong>300,192</strong> including GST.</p><p class="mb-0 small">LPO No: ECS/BNU/LP/357/23.</p></div></div>
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">DPO Charsadda (FY 2024-25)</h3><p class="mb-0">Supply of spare parts, tyres and batteries approved by competent authority as per demand of Charsadda District Police.</p></div></div>
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">Supply of Tyres - TMA Mardan (2022)</h3><p class="mb-0">4 sets Dunlop 255/70 R15, 8 sets Dunlop 255/70 R16, and 5 sets Panther 70/50 R16.</p></div></div>
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">NHMP Pre-Qualification</h3><p class="mb-0">Sector N-5 North-I, Khairabad. Period: 3 years, FY 2021-22 to FY 2023-24. Scope: spare parts, tyres, batteries, repair and maintenance of official vehicle fleet.</p></div></div>
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">Vehicle Repair Work Orders - DPO Mardan</h3><p class="mb-0">FY 2021-22: government vehicle repair, stationery and contingency. FY 2022-23: vehicle repair and spare parts supply. FY 2023-24: vehicle repair and spare parts for government vehicles, Operation Wing.</p></div></div>
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">RPO Mardan (2024)</h3><p class="mb-0">Special/Petty Repair Works at Regional Office Mardan, approved based on quotation dated 30-11-2024. Payment released after C&amp;W/CPO Engineer verification.</p></div></div>
+              <div class="col-md-6"><div class="printing-content-card"><h3 class="h5">DPO Swabi Repair Works</h3><p class="mb-0">Furniture and building repair at PS Swabi, PS Kalu Khan, PS Yar Hussain, PS Lahor and PS IDS in 2022. Tender accepted in 2023 for equipment/store items and maintenance/repair of Police buildings per KPPRA Procurement Rules 2014.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" style="background: var(--color-white);">
+      <div class="container">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10 text-center" data-aos="fade-up">
+            <span class="printing-eyebrow">Standards</span>
+            <h2 class="printing-title">Our Service Standards</h2>
+          </div>
+        </div>
+        <div class="row g-4 mb-5">
+          <div class="col-lg-4" data-aos="fade-up">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-shield-check"></i></div>
+              <h3>Quality Assurance</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Repairs conducted by qualified mechanical engineers</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Genuine spare parts used as per government specifications</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Work inspected and verified by C&amp;W/CPO Engineers</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Completion certificates issued upon satisfactory work</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Warranty provided on parts and labor</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-file-contract"></i></div>
+              <h3>Compliance &amp; Transparency</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Compliant with KPPRA Procurement Rules 2014</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Taxes deducted and deposited as per government rules</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Old spare parts returned to departments</li>
+                <li><i class="fas fa-check text-gold me-2"></i>No subletting of contracts</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Proper documentation and billing procedures</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="printing-content-card">
+              <div class="printing-card-icon"><i class="fas fa-clock"></i></div>
+              <h3>Timely Delivery</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Work commenced immediately upon approval</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Strict adherence to stipulated time periods</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Penalty clause compliance awareness</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Emergency repair capability</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="printing-content-card" style="background: linear-gradient(135deg, rgba(212, 160, 23, 0.08) 0%, rgba(212, 160, 23, 0.03) 100%); border-color: rgba(212, 160, 23, 0.35); border-width: 2px;">
+              <div class="text-center mb-4">
+                <div class="printing-card-icon mx-auto"><i class="fas fa-circle-check"></i></div>
+                <h2 class="printing-title h3">Why Choose IMRO International for Vehicle Repair?</h2>
+              </div>
+              <div class="row g-3">
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Pre-Qualified with National Highways &amp; Motorway Police (NHMP)</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Registered with Ordnance Depot, Nowshera Cantonment</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Provisionally Registered with Peshawar Logistics Area (Pakistan Army)</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Experienced team under Team Leader Fakir Taj</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Dedicated Auto Electrician for electrical system repairs</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Specialized Denter for body work and accident damage</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Proven track record with 16+ Government Departments</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>FBR and KPRA registered with active taxpayer status</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Competitive government-approved rates</div>
+                <div class="col-md-6"><i class="fas fa-check-circle text-gold me-2"></i>Transparent billing with proper documentation</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="fade-up">
+            <h2 class="printing-title text-center mb-4">Registration &amp; Certifications Relevant to Vehicle Services</h2>
+            <div class="printing-content-card p-0 overflow-hidden">
+              <div class="table-responsive">
+                <table class="imro-table">
+                  <thead><tr><th>Certificate</th><th>Authority</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>FBR Income Tax Registration</td><td>Federal Board of Revenue</td><td>Active</td></tr>
+                    <tr><td>Sales Tax Registration</td><td>FBR, w.e.f. 06-Oct-2017</td><td>Operative</td></tr>
+                    <tr><td>KPRA Registration</td><td>KP Revenue Authority</td><td>Active</td></tr>
+                    <tr><td>PPRA Supplier Registration</td><td>Federal Public Procurement</td><td>No. 5195</td></tr>
+                    <tr><td>Ordnance Depot Registration</td><td>Nowshera Cantonment</td><td>Registered</td></tr>
+                    <tr><td>Peshawar Logistics Area</td><td>Pakistan Army HQ</td><td>Provisionally Registered</td></tr>
+                    <tr><td>NHMP Pre-Qualification</td><td>National Highways Police N-5</td><td>Pre-Qualified, 3 Years</td></tr>
+                    <tr><td>Professional Tax Certificate</td><td>Excise &amp; Taxation Mardan</td><td>Paid upto June 2025</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="other-services-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9" data-aos="fade-up">
+            <div class="other-services-card">
+              <span class="printing-eyebrow">Coverage</span>
+              <h2 class="printing-title h3">Service Coverage Areas</h2>
+              <p class="printing-subtitle mb-0"><strong>Mardan</strong> | <strong>Swabi</strong> | <strong>Charsadda</strong> | <strong>Nowshera</strong> | <strong>Peshawar</strong> | <strong>Mohmand</strong> | <strong>KPK-wide</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-final-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="zoom-in">
+            <div class="cta-final-card">
+              <div>
+                <h2>Contact Us for Vehicle Repair Services</h2>
+                <p class="mb-2">Whether it is a single vehicle repair or maintaining an entire government fleet, IMRO International delivers professional, transparent, and timely mechanical services backed by government-verified credentials.</p>
+                <p class="mb-0 small"><i class="fas fa-location-dot text-gold me-2"></i>Sudais Colony, Rah-e-Sakoon Road, Baghdada, Mardan, KPK, Pakistan</p>
+                <p class="mb-0 small"><i class="fas fa-envelope text-gold me-2"></i>imrointernational2017@gmail.com</p>
+              </div>
+              <div class="d-flex gap-3 flex-wrap">
+                <a href="contact.html" class="btn btn-gold btn-lg"><i class="fas fa-envelope me-2"></i>Request Quote</a>
+                <a href="tel:+923138418877" class="btn btn-outline-gold btn-lg"><i class="fas fa-phone me-2"></i>Call Now</a>
+              </div>
+            </div>
+            <p class="text-center mt-3 text-muted small">All work orders, completion certificates, and supply orders are available for verification upon request.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-brand mb-2">IMRO International</p>
+          <p class="small mb-3">Government Contractor | General Order Supplier | Furniture Manufacturer</p>
+          <p class="small mb-1"><i class="fas fa-location-dot text-gold me-1" aria-hidden="true"></i>Sudais Colony, Rah-e-Sakoon Road, Baghdada, Mardan, KPK</p>
+          <p class="small mb-1"><i class="fas fa-phone text-gold me-1" aria-hidden="true"></i><a href="tel:+923138418877">+92-313-8418877</a></p>
+          <p class="small mb-1"><i class="fas fa-phone text-gold me-1" aria-hidden="true"></i><a href="tel:+923139035251">+92-313-9035251</a></p>
+          <p class="small mb-0"><i class="fas fa-envelope text-gold me-1" aria-hidden="true"></i><a href="mailto:imrointernational2017@gmail.com">imrointernational2017@gmail.com</a></p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h3 class="h6 text-white mb-3">Quick Links</h3>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="clients.html">Our Clients</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h3 class="h6 text-white mb-3">Registrations</h3>
+          <ul class="list-unstyled small mb-0">
+            <li>FBR NTN: 7349199-6</li>
+            <li>PPRA Supplier No: 5195</li>
+            <li>PEC Licence: C5/25023</li>
+            <li>KPRA: K7349199-6</li>
+            <li>Tax Status: Active / Operative</li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h3 class="h6 text-white mb-3">Supplier To</h3>
+          <ul class="list-unstyled small mb-0">
+            <li>Pakistan Army</li>
+            <li>OGDCL</li>
+            <li>WAPDA</li>
+            <li>SNGPL</li>
+            <li>Universities of Pakistan</li>
+            <li>Police Departments</li>
+            <li>NGOs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-white-50">
+        &copy; 2026 IMRO International. All Rights Reserved. | Serving Pakistan Since 2016
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/923138418877" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+  <button type="button" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up" aria-hidden="true"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

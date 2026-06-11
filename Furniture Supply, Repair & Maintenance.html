@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Furniture Supply, Repair &amp; Maintenance | IMRO International</title>
+  <meta name="description" content="IMRO International provides furniture manufacturing, supply, repair and maintenance for government departments, universities, schools, hospitals, NGOs and institutions across Pakistan.">
+  <link rel="canonical" href="https://www.imrointernational.com/Furniture%20Supply,%20Repair%20%26%20Maintenance.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .service-page-hero {
+      position: relative;
+      overflow: hidden;
+      padding: 8rem 0 5rem;
+      background:
+        radial-gradient(ellipse 68% 48% at 88% 12%, rgba(212, 160, 23, 0.11) 0%, transparent 58%),
+        radial-gradient(ellipse 44% 42% at 6% 82%, rgba(15, 23, 42, 0.06) 0%, transparent 58%),
+        linear-gradient(180deg, #ffffff 0%, #f8fafc 55%, #f1f5f9 100%);
+    }
+
+    .service-page-hero::before,
+    .service-directory::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+      background-size: 44px 44px;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    .service-hero-orb,
+    .service-directory-decor {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(72px);
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
+    .service-hero-orb-1 {
+      width: 300px;
+      height: 300px;
+      top: -100px;
+      right: 6%;
+      background: rgba(212, 160, 23, 0.16);
+    }
+
+    .service-hero-orb-2 {
+      width: 220px;
+      height: 220px;
+      left: -70px;
+      bottom: -70px;
+      background: rgba(15, 23, 42, 0.07);
+    }
+
+    .service-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid rgba(212, 160, 23, 0.35);
+      border-radius: 999px;
+      background: rgba(212, 160, 23, 0.12);
+      color: var(--color-navy);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .service-page-hero h1,
+    .service-title {
+      font-family: var(--font-heading);
+      color: var(--color-heading);
+      font-weight: 700;
+    }
+
+    .service-page-hero h1 {
+      font-size: clamp(2.35rem, 5vw, 4rem);
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-page-hero .lead,
+    .service-subtitle {
+      color: var(--color-text);
+      line-height: 1.8;
+      font-size: 1.06rem;
+    }
+
+    .service-hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .service-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.15rem;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(212, 160, 23, 0.25);
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-card,
+    .team-member-card,
+    .client-badge-item,
+    .hero-panel,
+    .cta-final-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(226, 232, 240, 0.95);
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-panel {
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+    }
+
+    .hero-panel-icon,
+    .service-card-icon,
+    .client-badge-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      background: rgba(212, 160, 23, 0.14);
+      color: var(--color-gold);
+      margin-bottom: 1rem;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.8rem;
+      margin-top: 1.25rem;
+    }
+
+    .hero-stat {
+      padding: 1rem;
+      border-radius: var(--radius);
+      background: var(--color-bg-soft);
+      text-align: center;
+    }
+
+    .hero-stat strong {
+      display: block;
+      color: var(--color-navy);
+      font-weight: 800;
+      font-size: 1.28rem;
+    }
+
+    .hero-stat span {
+      color: var(--color-text-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .service-directory {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    }
+
+    .service-directory-decor {
+      width: 280px;
+      height: 280px;
+      right: -90px;
+      top: 16rem;
+      background: rgba(212, 160, 23, 0.13);
+    }
+
+    .service-card,
+    .team-member-card {
+      position: relative;
+      overflow: hidden;
+      height: 100%;
+      padding: 1.6rem;
+      border-radius: var(--radius-lg);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .service-card::before,
+    .team-member-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--color-gold), rgba(212, 160, 23, 0.18));
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .service-card:hover,
+    .team-member-card:hover,
+    .client-badge-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-card:hover::before,
+    .team-member-card:hover::before {
+      opacity: 1;
+    }
+
+    .service-card h3,
+    .service-card h4,
+    .team-member-card h3 {
+      color: var(--color-navy);
+      margin-bottom: 0.75rem;
+    }
+
+    .service-card li {
+      margin-bottom: 0.55rem;
+      color: var(--color-text);
+      line-height: 1.55;
+    }
+
+    .team-avatar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4rem;
+      height: 4rem;
+      border-radius: 50%;
+      background: var(--gradient-accent);
+      color: var(--color-navy);
+      font-weight: 800;
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .role {
+      color: var(--color-navy);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .credentials {
+      color: var(--color-text-light);
+      margin-bottom: 0;
+    }
+
+    .team-leader-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-top: 1rem;
+      padding: 0.45rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(212, 160, 23, 0.13);
+      color: var(--color-navy);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .image-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 16rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .showcase-img {
+      width: 100%;
+      height: 100%;
+      min-height: 16rem;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .image-card:hover .showcase-img {
+      transform: scale(1.05);
+    }
+
+    .image-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 1.4rem;
+      color: #ffffff;
+      background: linear-gradient(180deg, transparent 0%, rgba(15, 23, 42, 0.86) 100%);
+    }
+
+    .image-overlay i {
+      color: var(--color-gold);
+      font-size: 1.35rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .image-overlay p {
+      margin: 0;
+      font-weight: 800;
+    }
+
+    .client-badge-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .client-badge-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      min-height: 5.2rem;
+      padding: 1rem;
+      border-radius: var(--radius);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .client-badge-icon {
+      flex: 0 0 auto;
+      margin-bottom: 0;
+    }
+
+    .client-badge-name {
+      color: var(--color-navy);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .section-divider {
+      width: 100%;
+      height: 1px;
+      margin: 2.5rem 0;
+      background: linear-gradient(90deg, transparent, rgba(212, 160, 23, 0.55), transparent);
+    }
+
+    .imro-table {
+      width: 100%;
+      margin: 0;
+      overflow: hidden;
+      border-collapse: separate;
+      border-spacing: 0;
+    }
+
+    .imro-table th,
+    .imro-table td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--color-border);
+      vertical-align: top;
+    }
+
+    .imro-table th {
+      background: rgba(15, 23, 42, 0.04);
+      color: var(--color-navy);
+      font-weight: 800;
+    }
+
+    .imro-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .cta-final-section {
+      padding: 4.5rem 0;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    }
+
+    .cta-final-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: 2.2rem;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.97), rgba(30, 41, 59, 0.96));
+      color: #ffffff;
+    }
+
+    .cta-final-card h2 {
+      color: #ffffff;
+    }
+
+    .cta-final-card p {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .btn-outline-gold {
+      color: #ffffff;
+      border: 2px solid var(--color-gold);
+      background: transparent;
+      font-weight: 700;
+    }
+
+    .btn-outline-gold:hover,
+    .btn-outline-gold:focus {
+      color: var(--color-navy);
+      background: var(--color-gold);
+      border-color: var(--color-gold);
+    }
+
+    @media (max-width: 991.98px) {
+      .client-badge-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .cta-final-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .service-page-hero {
+        padding: 7rem 0 3.5rem;
+      }
+
+      .hero-stats,
+      .client-badge-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card,
+      .team-member-card,
+      .cta-final-card {
+        padding: 1.25rem;
+      }
+
+      .imro-table th,
+      .imro-table td {
+        min-width: 10rem;
+        padding: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav id="navbarImro" class="navbar navbar-expand-lg navbar-imro fixed-top" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">IMRO <span class="brand-accent">International</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavImro" aria-controls="navbarNavImro" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavImro">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="services.html" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+              <ul class="dropdown-menu dropdown-menu-imro" aria-labelledby="servicesDropdown">
+                <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                <li><a class="dropdown-item" href="printing.html">Printing Services</a></li>
+                <li><a class="dropdown-item" href="vehicle-repair.html">Vehicle Repair</a></li>
+                <li><a class="dropdown-item active" aria-current="page" href="Furniture%20Supply,%20Repair%20%26%20Maintenance.html">Furniture Supply, Repair &amp; Maintenance</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="clients.html">Clients</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="certifications.html">Certifications</a></li>
+            <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-cta-nav" href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="service-page-hero">
+      <div class="service-hero-orb service-hero-orb-1"></div>
+      <div class="service-hero-orb service-hero-orb-2"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7" data-aos="fade-right">
+            <span class="service-eyebrow"><i class="fas fa-chair me-2"></i>Registered Furniture Manufacturer</span>
+            <h1>Furniture Supply, Repair &amp; Maintenance Services</h1>
+            <p class="lead">IMRO International is a FBR-registered furniture manufacturer, supplier, and repair contractor serving government departments, universities, schools, hospitals, NGOs, and private institutions across Khyber Pakhtunkhwa and Pakistan.</p>
+            <p class="lead">With our dedicated in-house furniture team, skilled carpenters, welders, painters, and polishers, we deliver quality furniture solutions from brand new custom manufacturing to professional repair and restoration.</p>
+            <div class="service-hero-badges">
+              <div class="service-hero-badge"><i class="fas fa-industry text-gold"></i><span>FBR Activity Code 310000</span></div>
+              <div class="service-hero-badge"><i class="fas fa-users-gear text-gold"></i><span>10+ Skilled Craftsmen</span></div>
+              <div class="service-hero-badge"><i class="fas fa-building-columns text-gold"></i><span>Government &amp; NGO Projects</span></div>
+            </div>
+          </div>
+          <div class="col-lg-5" data-aos="fade-left" data-aos-delay="100">
+            <div class="hero-panel">
+              <div class="hero-panel-icon"><i class="fas fa-award"></i></div>
+              <p><strong>Trusted Furniture Partner</strong></p>
+              <div class="hero-stats">
+                <div class="hero-stat"><strong>14</strong><span>Team Members</span></div>
+                <div class="hero-stat"><strong>20+</strong><span>Institutional Clients</span></div>
+                <div class="hero-stat"><strong>KPK</strong><span>Wide Coverage</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" style="background: var(--color-white);">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5" data-aos="fade-up">
+            <span class="service-eyebrow">Furniture Division</span>
+            <h2 class="service-title">Our Furniture Team</h2>
+            <p class="service-subtitle mt-3">Led by Raza Khan, Team Leader / Chief Executive, with skilled craftsmen and specialists.</p>
+          </div>
+        </div>
+        <div class="row justify-content-center g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="team-member-card">
+              <div class="team-avatar">RK</div>
+              <h3>Raza Khan</h3>
+              <p class="role">Team Leader / Chief Executive</p>
+              <p class="credentials">Furniture division leadership and government contracting</p>
+              <div class="team-leader-badge"><i class="fas fa-star"></i><span>Team Leader</span></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="team-member-card"><div class="team-avatar">MF</div><h3>Muhammad Faisal</h3><p class="role">Social Media Manager</p><p class="credentials">Social Media Manager / Team Member</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member-card"><div class="team-avatar"><i class="fas fa-users"></i></div><h3>Production Team</h3><p class="role">Carpenters, Welders, Painters, Polishers</p><p class="credentials">In-house team for manufacturing, repair, finishing and quality control</p></div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="service-card p-0">
+              <div class="table-responsive">
+                <table class="imro-table">
+                  <thead><tr><th>#</th><th>Name</th><th>Role / Specialization</th></tr></thead>
+                  <tbody>
+                    <tr><td>1</td><td><strong>Raza Khan</strong></td><td>Team Leader / Chief Executive</td></tr>
+                    <tr><td>2</td><td><strong>Muhammad Faisal</strong></td><td>Social Media Manager / Team Member</td></tr>
+                    <tr><td>3</td><td><strong>Ismail Khan</strong></td><td>Carpenter (10 Years Experience)</td></tr>
+                    <tr><td>4</td><td><strong>Shahzad Khan</strong></td><td>Carpenter (5 Years Experience)</td></tr>
+                    <tr><td>5</td><td><strong>Niaz Meer</strong></td><td>Carpenter (15 Years Experience)</td></tr>
+                    <tr><td>6</td><td><strong>Imran</strong></td><td>Welder (5 Years Experience)</td></tr>
+                    <tr><td>7</td><td><strong>Sarbiland</strong></td><td>Painter (10 Years Experience)</td></tr>
+                    <tr><td>8</td><td><strong>Amir Khan</strong></td><td>Polisher (10 Years Experience)</td></tr>
+                    <tr><td>9</td><td><strong>Kashif Khan</strong></td><td>Polisher (10 Years Experience)</td></tr>
+                    <tr><td>10</td><td><strong>Dawood</strong></td><td>Polisher (10 Years Experience)</td></tr>
+                    <tr><td>11</td><td><strong>Sattar Khan</strong></td><td>Machine Operator (20 Years Experience)</td></tr>
+                    <tr><td>12</td><td><strong>Usama Khan</strong></td><td>Machine Operator (10 Years Experience)</td></tr>
+                    <tr><td>13</td><td><strong>Islam Gul</strong></td><td>Quality Control (15 Years Experience)</td></tr>
+                    <tr><td>14</td><td><strong>Sulaiman Shah</strong></td><td>Store Incharge (20 Years Experience)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-directory section-padding">
+      <div class="service-directory-decor"></div>
+      <div class="container position-relative">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10 text-center" data-aos="fade-up">
+            <span class="service-eyebrow">Capabilities</span>
+            <h2 class="service-title">Our Furniture Services</h2>
+            <p class="service-subtitle mt-3">New furniture manufacturing, institutional supply, repair, restoration, welding, polishing, finishing and maintenance.</p>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-4" data-aos="fade-up">
+            <div class="image-card">
+              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80" alt="Furniture manufacturing and supply" class="showcase-img">
+              <div class="image-overlay"><i class="fas fa-couch"></i><p>Furniture Supply</p></div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="image-card">
+              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&q=80" alt="Furniture workshop tools" class="showcase-img">
+              <div class="image-overlay"><i class="fas fa-hammer"></i><p>Repair &amp; Restoration</p></div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="image-card">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80" alt="Institutional furniture" class="showcase-img">
+              <div class="image-overlay"><i class="fas fa-school"></i><p>Institutional Furniture</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-briefcase"></i></div>
+              <h3>Office Furniture</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Office chairs, cushioned chairs, executive and revolving chairs</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Office tables with lamination tops and drawers</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Computer chairs, sofa sets, office racks and bookshelves</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-school"></i></div>
+              <h3>Educational Furniture</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Student tablet chairs, desk benches and school chairs</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Student single beds, steel beds, teacher tables and chairs</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Rostrums, notice boards and white boards</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-hospital"></i></div>
+              <h3>Hostel &amp; Healthcare</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Hospital grade double bed sheets</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Single beds, steel beds and hostel furniture</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Staff chairs, staff tables and sofa sets</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-box-archive"></i></div>
+              <h3>Storage &amp; Miscellaneous</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Steel almirahs and principal/director tables</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Wooden benches, steel benches and custom storage</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Degree folders and file covers</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+              <h3>Repair &amp; Restoration</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Office chair, office table, wooden bench and steel bench repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Sofa set repair, office rack repair and revolving chair repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Chair polishing, refinishing, painting and touch-up</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+              <h3>Finishing &amp; Metal Work</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Machine-based chair repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Welding and metal work repair</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Wood polishing and professional finishing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="section-divider"></div>
+            <h2 class="service-title text-center mb-4">Verified Government Contracts &amp; Supply Orders</h2>
+            <div class="row g-4">
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">District &amp; Sessions Court Mardan (2025)</h3><p>Repair of court furniture including office chairs, office tables, wooden benches, steel benches, sofa sets, office racks, executive revolving chairs and computer chairs.</p><p class="mb-0"><strong>Total excluding KPRA Tax:</strong> Rs. 4,04,284<br><strong>Grand Total including KPRA Tax:</strong> Rs. 4,64,927</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">Police Stations District Swabi (2022)</h3><p>Furniture repair works for PS Swabi, PS Kalu Khan, PS Yar Hussain, PS Lahor and PS IDS.</p><p class="mb-0">Completion certificate issued by DPO Swabi confirming satisfactory completion according to cost estimate.</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">Fazal Haq College Mardan (2022-2023)</h3><p>Supply of student single beds, Shesham Wood 6x3. Orders include 80 Nos. in Dec 2022 and two further orders of 50 Nos. each in 2023.</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">WAPDA Tarbela 5th Extension HP (2023)</h3><p>Procurement of furniture and ancillary equipment for local schools under community development program.</p><p class="mb-0"><strong>Total:</strong> Rs. 4,97,000</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">WAPDA Tarbela 5th Extension HP (2024)</h3><p>Procurement of furniture and accessories for schools in Tehsil Ghazi under Social Development Plan T-5 IIP.</p><p class="mb-0"><strong>Sub Total:</strong> Rs. 25,42,500</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">Friends Welfare Association Pakistan (2023)</h3><p>Provision of school furniture under Japan/KfW funded project including student tablet chairs, rostrums, office chairs, principal tables, revolving chairs, steel almirahs and notice boards.</p><p class="mb-0"><strong>Total:</strong> Rs. 44,58,030</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">University of Peshawar (2024)</h3><p>Supply of 100 tablet chairs with steel frame, wooden strips and writing arm.</p><p class="mb-0"><strong>Total:</strong> Rs. 4,10,000</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">UET Mardan (2023-2024)</h3><p>Repair of chairs in computer software labs, and supply of 40 Nos. 16 gauge steel beds for Malik Ahmad Khan Boys Hostel.</p><p class="mb-0"><strong>Chair repair total:</strong> Rs. 61,000</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">Nowshera Cantonment (2020)</h3><p>Supply/work order for Modern Montessori School items including staff chairs, tables, round tables, carpets, sofa sets, white boards, student chairs, student tables and safe racks/shelves.</p></div></div>
+              <div class="col-md-6"><div class="service-card"><h3 class="h5">Mardan Medical Complex</h3><p>Purchase order for hospital grade double bed sheets.</p><p class="mb-0"><strong>300 sheets at Rs. 1,600:</strong> Rs. 4,80,000</p></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10" data-aos="fade-up">
+            <h2 class="service-title text-center mb-4">Furniture Product Range at a Glance</h2>
+            <div class="service-card p-0">
+              <div class="table-responsive">
+                <table class="imro-table">
+                  <thead><tr><th>Category</th><th>Products</th><th>Standards</th></tr></thead>
+                  <tbody>
+                    <tr><td>Educational Furniture</td><td>Student tablet chairs, teacher chairs, teacher tables, student desks, rostrums, white boards, notice boards</td><td>ERRA / Government / Custom</td></tr>
+                    <tr><td>Office Furniture</td><td>Office chairs, executive/revolving chairs, office tables, sofas, steel almirahs, office racks</td><td>ERRA / Heavy Duty / Government</td></tr>
+                    <tr><td>Hostel &amp; Hospital Furniture</td><td>Single beds, steel beds, double bed sheets</td><td>Hostel Grade / University Standard / Medical Standard</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10 text-center" data-aos="fade-up">
+            <span class="service-eyebrow">Clients</span>
+            <h2 class="service-title">Our Valued Clients - Furniture Division</h2>
+            <p class="service-subtitle mt-3">Trusted by government, judicial, education, health, development and NGO clients.</p>
+          </div>
+        </div>
+        <div class="row justify-content-center g-4">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="client-badge-grid">
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-scale-balanced"></i></div><span class="client-badge-name">District &amp; Sessions Court Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-shield-halved"></i></div><span class="client-badge-name">DPO Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-shield-halved"></i></div><span class="client-badge-name">DPO Swabi</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-building-shield"></i></div><span class="client-badge-name">RPO Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-city"></i></div><span class="client-badge-name">TMA Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-building-columns"></i></div><span class="client-badge-name">Cantonment Board Nowshera</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-university"></i></div><span class="client-badge-name">University of Peshawar</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-university"></i></div><span class="client-badge-name">UET Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-university"></i></div><span class="client-badge-name">University of Haripur</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-school"></i></div><span class="client-badge-name">Fazal Haq College Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-bolt"></i></div><span class="client-badge-name">WAPDA - Tarbela 5th Extension HP</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-hand-holding-heart"></i></div><span class="client-badge-name">Friends Welfare Association Pakistan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-hospital"></i></div><span class="client-badge-name">Mardan Medical Complex</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-truck-medical"></i></div><span class="client-badge-name">DHQ Mardan / Rescue 1122 Mardan</span></div>
+              <div class="client-badge-item"><div class="client-badge-icon"><i class="fas fa-school-flag"></i></div><span class="client-badge-name">Modern Montessori School, Nowshera Cantt</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" style="background: var(--color-white);">
+      <div class="container">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-10 text-center" data-aos="fade-up">
+            <span class="service-eyebrow">Why IMRO</span>
+            <h2 class="service-title">Why Choose IMRO International for Furniture?</h2>
+          </div>
+        </div>
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up"><div class="service-card text-center"><div class="service-card-icon mx-auto"><i class="fas fa-certificate"></i></div><h3 class="h5">FBR Registered</h3><p>Furniture manufacturer under activity code 310000.</p></div></div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="50"><div class="service-card text-center"><div class="service-card-icon mx-auto"><i class="fas fa-file-contract"></i></div><h3 class="h5">PPRA &amp; KPRA</h3><p>Registered supplier and active service provider.</p></div></div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100"><div class="service-card text-center"><div class="service-card-icon mx-auto"><i class="fas fa-user-check"></i></div><h3 class="h5">Skilled Team</h3><p>Carpenters, welders, painters, polishers and machine operators.</p></div></div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="150"><div class="service-card text-center"><div class="service-card-icon mx-auto"><i class="fas fa-truck-fast"></i></div><h3 class="h5">On-Time Delivery</h3><p>Strict adherence to stipulated supply and repair timelines.</p></div></div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4" data-aos="fade-up">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-clipboard-check"></i></div>
+              <h3>Quality Assurance Process</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Furniture manufactured as per approved sample</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Inspection by Quality Control team before dispatch</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Sub-standard supply replaced free of cost</li>
+                <li><i class="fas fa-check text-gold me-2"></i>KPPRA Procurement Rules 2014 compliance</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="50">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-clock"></i></div>
+              <h3>Timely Delivery</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Delivery timelines followed as per supply orders</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Penalty clause awareness for government contracts</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Emergency furniture supply capability</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card">
+              <div class="service-card-icon"><i class="fas fa-shield-halved"></i></div>
+              <h3>Warranty &amp; After-Sale Service</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="fas fa-check text-gold me-2"></i>Comprehensive warranty on supplied furniture</li>
+                <li><i class="fas fa-check text-gold me-2"></i>Back-up/replacement during warranty period</li>
+                <li><i class="fas fa-check text-gold me-2"></i>After-sale repair and maintenance support</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-final-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="zoom-in">
+            <div class="cta-final-card">
+              <div>
+                <h2>Get a Quote for Your Furniture Needs</h2>
+                <p class="mb-2">Whether you need new furniture manufacturing, bulk institutional supply, or professional furniture repair and restoration, IMRO International is your trusted partner.</p>
+                <p class="mb-0 small"><i class="fas fa-location-dot text-gold me-2"></i>Sudais Colony, Rah-e-Sakoon Road, Baghdada, Mardan, KPK, Pakistan</p>
+                <p class="mb-0 small"><i class="fas fa-envelope text-gold me-2"></i>imrointernational2017@gmail.com</p>
+                <p class="mb-0 small"><i class="fas fa-certificate text-gold me-2"></i>Registered with PPRA, FBR, KPRA, PEC, and Mardan Chamber of Commerce</p>
+              </div>
+              <div class="d-flex gap-3 flex-wrap">
+                <a href="contact.html" class="btn btn-gold btn-lg"><i class="fas fa-envelope me-2"></i>Request Quote</a>
+                <a href="tel:+923138418877" class="btn btn-outline-gold btn-lg"><i class="fas fa-phone me-2"></i>Call Now</a>
+              </div>
+            </div>
+            <p class="text-center mt-3 text-muted small">Government organizations, educational institutions, hospitals, NGOs, and private firms are welcome to request quotations. Work orders, supply orders, and completion certificates are available for verification upon request.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-brand mb-2">IMRO International</p>
+          <p class="small mb-3">Government Contractor | General Order Supplier | Furniture Manufacturer</p>
+          <p class="small mb-1"><i class="fas fa-location-dot text-gold me-1" aria-hidden="true"></i>Sudais Colony, Rah-e-Sakoon Road, Baghdada, Mardan, KPK</p>
+          <p class="small mb-1"><i class="fas fa-phone text-gold me-1" aria-hidden="true"></i><a href="tel:+923138418877">+92-313-8418877</a></p>
+          <p class="small mb-1"><i class="fas fa-phone text-gold me-1" aria-hidden="true"></i><a href="tel:+923139035251">+92-313-9035251</a></p>
+          <p class="small mb-0"><i class="fas fa-envelope text-gold me-1" aria-hidden="true"></i><a href="mailto:imrointernational2017@gmail.com">imrointernational2017@gmail.com</a></p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h3 class="h6 text-white mb-3">Quick Links</h3>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="clients.html">Our Clients</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h3 class="h6 text-white mb-3">Registrations</h3>
+          <ul class="list-unstyled small mb-0">
+            <li>FBR NTN: 7349199-6</li>
+            <li>PPRA Supplier No: 5195</li>
+            <li>PEC Licence: C5/25023</li>
+            <li>KPRA: K7349199-6</li>
+            <li>Tax Status: Active / Operative</li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h3 class="h6 text-white mb-3">Supplier To</h3>
+          <ul class="list-unstyled small mb-0">
+            <li>Pakistan Army</li>
+            <li>OGDCL</li>
+            <li>WAPDA</li>
+            <li>SNGPL</li>
+            <li>Universities of Pakistan</li>
+            <li>Police Departments</li>
+            <li>NGOs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-white-50">
+        &copy; 2026 IMRO International. All Rights Reserved. | Serving Pakistan Since 2016
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/923138418877" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+  <button type="button" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up" aria-hidden="true"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

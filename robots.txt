@@ -1,0 +1,5 @@
+# IMRO International
+User-agent: *
+Allow: /
+
+Sitemap: https://www.imrointernational.com/sitemap.xml
